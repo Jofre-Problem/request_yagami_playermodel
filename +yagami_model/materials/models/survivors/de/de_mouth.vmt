@@ -1,0 +1,10 @@
+vertexlitgeneric
+{
+$baseTexture "models\survivors\de\de_mouth_di"
+
+$bumpmap "models\survivors\de\de_mouth_nm"
+$phong 1
+$nodecal 1
+$ambientocclusion 1
+$halflambert 0
+}

@@ -1,0 +1,15 @@
+patch
+{
+	include "materials/models/survivors/survivors_it_shared.vmt"
+	insert
+	{
+$baseTexture "models\survivors\yagami\yag_hair_di"
+$bumpmap "models\survivors\yagami\yag_hair_nm"
+$halflambert 1
+$translucent 1
+$phong 1
+$phongboost 0.6
+$nodecal 1
+$nocull 1
+}
+}

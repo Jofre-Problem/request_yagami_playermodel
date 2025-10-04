@@ -1,0 +1,15 @@
+vertexlitgeneric
+{
+$baseTexture "models\survivors\yagami\yag_jeans_di"
+$bumpmap "models\survivors\yagami\yag_jeans_nm"
+$phong 1
+$phongboost 1
+$phongexponent 2
+$halflambert 0
+"$phongfresnelranges"	"[0 0.5 1]"
+$ambientocclusion 1
+$nodecal 1
+
+
+$diffuseexp "1.5"
+}
